@@ -1,0 +1,3 @@
+const { Intents, Collection, Client, GuildMember, MessageActionRow, WebhookClient,MessagePayload, GatewayIntentBits, MessageSelectMenu, Modal, MessageEmbed,MessageButton, MessageAttachment, Permissions, TextInputComponent} = require('discord.js');
+const { client, db ,TC , dbTickets , settings} = require('../../index');
+
